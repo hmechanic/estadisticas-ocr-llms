@@ -15,6 +15,7 @@ output_pdf/
 output_img/
 output_img_tunja/
 divipola_file/
+output_pdf_muestra/
 
 # Archivos generados y Logs
 *.xlsx
