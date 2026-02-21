@@ -1,0 +1,26 @@
+# Entorno y Secretos
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datos y Salidas (PDFs e Imágenes)
+output_pdf/
+output_img/
+output_img_tunja/
+divipola_file/
+
+# Archivos generados y Logs
+*.xlsx
+*.log
+error_download.log
+municipios.txt
+
+# Documentación del experimento (Si prefieres no trackearla)
+experimento.md
