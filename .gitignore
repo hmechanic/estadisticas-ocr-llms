@@ -19,7 +19,6 @@ divipola_file/
 # Archivos generados y Logs
 *.xlsx
 *.log
-error_download.log
 municipios.txt
 
 # Documentación del experimento (Si prefieres no trackearla)
