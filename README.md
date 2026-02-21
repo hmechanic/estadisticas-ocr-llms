@@ -33,12 +33,6 @@ Este proyecto automatiza la extracción, procesamiento y análisis de los formul
     pip install -r requirements.txt
     ```
 
-4.  **Variables de Entorno:**
-    Crea un archivo `.env` en la raíz con tu API Key de Google GenAI:
-    ```env
-    GOOGLE_API_KEY=tu_api_key_aqui
-    ```
-
 ---
 
 ## 📂 Estructura de Módulos y Uso
